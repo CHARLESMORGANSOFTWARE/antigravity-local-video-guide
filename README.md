@@ -13,8 +13,8 @@ Two recent productions using the workflow. These finished AI-assisted dramatizat
 
 | Charlie After Dark — The Alien Abduction | Love's Travel Stop — The Bus Trip |
 | --- | --- |
-| [![Charlie After Dark preview](examples/charlie-after-dark.jpg)](https://github.com/CHARLESMORGANSOFTWARE/antigravity-local-video-guide/releases/download/v1.0.0/Charlie-After-Dark-Alien-Abduction.mp4) | [![Bus trip preview](examples/bus-trip.jpg)](https://github.com/CHARLESMORGANSOFTWARE/antigravity-local-video-guide/releases/download/v1.0.0/Loves-Travel-Stop-Bus-Trip.mp4) |
-| 26 seconds, 1080 × 1920, 30 fps; ten shots; moving beam, rigid props, composited art, synchronized dialogue and targeted gaze/landing repairs. [Watch Reel](https://www.instagram.com/reel/DhqfP2glQ_k/) · [Download MP4](https://github.com/CHARLESMORGANSOFTWARE/antigravity-local-video-guide/releases/download/v1.0.0/Charlie-After-Dark-Alien-Abduction.mp4) | 87.27 seconds, 1920 × 1080, 30 fps; ten shots; local voiceover, timed captions, camera choreography and original procedural sound effects. [Download MP4](https://github.com/CHARLESMORGANSOFTWARE/antigravity-local-video-guide/releases/download/v1.0.0/Loves-Travel-Stop-Bus-Trip.mp4) |
+| [![Charlie After Dark preview](examples/charlie-after-dark.jpg)](https://github.com/CHARLESMORGANSOFTWARE/local-video-animation/releases/download/v1.0.0/Charlie-After-Dark-Alien-Abduction.mp4) | [![Bus trip preview](examples/bus-trip.jpg)](https://github.com/CHARLESMORGANSOFTWARE/local-video-animation/releases/download/v1.0.0/Loves-Travel-Stop-Bus-Trip.mp4) |
+| 26 seconds, 1080 × 1920, 30 fps; ten shots; moving beam, rigid props, composited art, synchronized dialogue and targeted gaze/landing repairs. [Watch Reel](https://www.instagram.com/reel/DhqfP2glQ_k/) · [Download MP4](https://github.com/CHARLESMORGANSOFTWARE/local-video-animation/releases/download/v1.0.0/Charlie-After-Dark-Alien-Abduction.mp4) | 87.27 seconds, 1920 × 1080, 30 fps; ten shots; local voiceover, timed captions, camera choreography and original procedural sound effects. [Download MP4](https://github.com/CHARLESMORGANSOFTWARE/local-video-animation/releases/download/v1.0.0/Loves-Travel-Stop-Bus-Trip.mp4) |
 
 [Charlie technical QC](examples/charlie-after-dark-qc.json) · [Bus-trip technical QC](examples/bus-trip-qc.json)
 
@@ -24,7 +24,7 @@ The bus-trip master has 2,618 frames; its final frame render took 60.32 seconds 
 
 With a GitHub CLI release that supports Agent Skills:
 
-    gh skill install CHARLESMORGANSOFTWARE/antigravity-local-video-guide local-video-animation --agent codex --scope project
+    gh skill install CHARLESMORGANSOFTWARE/local-video-animation local-video-animation --agent codex --scope project
 
 For Antigravity, use the same command with --agent antigravity. Or copy the entire [skills/local-video-animation](skills/local-video-animation) directory to a compatible agent's skills directory. For project-scoped Codex, that is .agents/skills/. The original [Antigravity narration guide and master prompt](docs/antigravity-narration-guide.md) is preserved for readers who prefer copy-and-paste instructions.
 
@@ -58,7 +58,7 @@ Core rendering does not require cloud services. Initial installs/model downloads
 - [Animation reference](skills/local-video-animation/references/animation.md) — layered Blender, facial continuity, effects and recovery.
 - [Media verification CLI](skills/local-video-animation/scripts/verify_media.py) — format checks, full decode, exact frame count and SHA-256.
 - [Original narrated-video implementation guide](docs/antigravity-narration-guide.md) — Qwen3-TTS, faster-whisper and FFmpeg reference scripts.
-- [Release v1.0.0](https://github.com/CHARLESMORGANSOFTWARE/antigravity-local-video-guide/releases/tag/v1.0.0) — two finished example videos.
+- [Release v1.0.0](https://github.com/CHARLESMORGANSOFTWARE/local-video-animation/releases/tag/v1.0.0) — two finished example videos.
 
 ## Run a minimal local verification test
 
