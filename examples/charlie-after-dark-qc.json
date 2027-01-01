@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "errors": [],
+  "file": "Charlie-After-Dark-Alien-Abduction.mp4",
+  "sha256": "7454d80eb6d49a052742114d36c3486a45b545cc84daec13109da3fb5e2b5406",
+  "bytes": 44892622,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": "30",
+    "decoded_frames": 780,
+    "duration_seconds": 26.0
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration_seconds": 26.0
+  },
+  "full_decode": true
+}

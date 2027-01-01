@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "errors": [],
+  "file": "Loves-Travel-Stop-Bus-Trip.mp4",
+  "sha256": "1ca3926e28762e35a4557218d38b11469b948264e90ae9014cfe26dd377e5013",
+  "bytes": 155284487,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "fps": "30",
+    "decoded_frames": 2618,
+    "duration_seconds": 87.266667
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration_seconds": 87.266
+  },
+  "full_decode": true
+}
